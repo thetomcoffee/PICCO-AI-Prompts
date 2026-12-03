@@ -1,11 +1,15 @@
 # Testing Prompts Using PICCO #
 
-PICCO stands for 
+PICCO stands for:
+
 Persona -- What person should the model act like? For example a job coach.
-Instructions -- What you do want the model to do.
-Context -- Use context to provide some background. This shapes what the answer will be. 
-Constraint -- This adds some guardrails to the interaction. This can include tone, length, format, and things to avoid.
-Output -- What kind of format do you want? Lumo, ChatGPT default to text output. However, you can set it to output a bulleted list, JSON, HTML, etc. 
+Instructions -- What you do want the model to do.  
+
+Context -- Use context to provide some background. This shapes what the answer will be.  
+
+Constraint -- This adds some guardrails to the interaction. This can include tone, length, format, and things to avoid.  
+
+Output -- What kind of format do you want? Lumo, ChatGPT default to text output. However, you can set it to output a bulleted list, JSON, HTML, etc.  
 
 ## IT Trainer Prompts ##
 
