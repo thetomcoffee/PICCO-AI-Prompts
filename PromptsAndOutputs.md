@@ -12,6 +12,7 @@ Constraint -- This adds some guardrails to the interaction. This can include ton
 Output -- What kind of format do you want? Lumo, ChatGPT default to text output. However, you can set it to output a bulleted list, JSON, HTML, etc.  
 
 ## IT Trainer Prompts ##
+### Lumo 2.0 Max ###
 
 ``
 Take on the persona of an IT trainer. 
@@ -23,7 +24,7 @@ development. I want to learn flutter and dart.
 What are my 3 best resources to learn flutter and dart?
 ``
 
-Lumo 2.0 Max output
+
 
 Great question — and coming from C#/Java and web development, you're actually in a strong position. Flutter's widget model will feel familiar (compositional UI like React), Dart reads a lot like C#, and you already understand OOP deeply. Let me check what the current top learning resources are so I don't recommend anything stale.
 
@@ -115,6 +116,7 @@ If your schedule slips (it will, some weeks), don't compress the phases — drop
 
 
 ## PICCO Prompt Engineering Lesson ##
+### Lumo 2.0 Max ###
 
 ``
 Take on the role of a university professor. Please teach me about using PICCO in AI prompts. Specifically I’d like to get better at prompt engineering. Please grade is prompt this prompt as a university professor.
