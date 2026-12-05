@@ -11,6 +11,10 @@ Constraint -- This adds some guardrails to the interaction. This can include ton
 
 Output -- What kind of format do you want? Lumo, ChatGPT default to text output. However, you can set it to output a bulleted list, JSON, HTML, etc.  
 
+(Peterson, Chase. "Prompt Engineering
+Or: How I Learned To Stop Worrying And Trust The
+Framework." Prompt Engineering Workshop, 21 September 2026, Metro State University, Saint Paul.)
+
 ## IT Trainer Prompts ##
 ### Lumo 2.0 Max ###
 
