@@ -2,7 +2,8 @@
 
 PICCO stands for:
 
-Persona -- What person should the model act like? For example a job coach.
+Persona -- What person should the model act like? For example a job coach.  
+
 Instructions -- What you do want the model to do.  
 
 Context -- Use context to provide some background. This shapes what the answer will be.  
